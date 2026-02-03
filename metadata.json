@@ -1,0 +1,8 @@
+{
+  "name": "Nutriviti-Prana Intelligence",
+  "description": "A multimodal health intelligence system combining vegetarian nutrition reasoning with science-aligned breathwork for sustainable human performance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
